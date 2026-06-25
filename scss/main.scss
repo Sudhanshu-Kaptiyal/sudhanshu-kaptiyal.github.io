@@ -313,7 +313,13 @@ body {
      justify-content: space-around;
      margin-bottom: 0 !important;
 }
-.menu ul li {
+.menu ul{
+     #btn4{
+          padding: 0 !important;
+          margin-bottom: 1.5rem !important;
+     }
+}
+.menu ul li{
      opacity: 0;
      transform: translateY(-25px);
      padding-top: 44vh;
@@ -327,6 +333,19 @@ body {
      transition: all .3s ease;
      margin-bottom: 1.5rem;
 }
+.menu ul li a{
+     padding-top: 44vh;
+     padding-bottom: 4vh;
+     position: relative;
+     width: 19vw;
+     display: inline-block;
+     color: $color-1;
+     padding-left: 4rem;
+     padding-right: 4rem;
+     transition: all .3s ease;
+     max-height: 288px !important;
+}
+
 .menu ul li p {
      font-family: GeneralSans-Regular;
      text-align: left;
@@ -905,6 +924,17 @@ body{
           display: flex;
           justify-content: center;
           padding-top: 0vh;
+          width: 100%;
+     }
+     .menu ul li a{
+          display: flex;
+          justify-content: center;
+          padding-top: 0vh;
+          width: 100%;
+          padding-left: 4rem;
+          padding-right: 4rem;
+          color: $color-1;
+          transition: all .3s ease;
      }
      .menu ul li bu {
           padding: 0;

@@ -42,80 +42,80 @@ fill.to('#percent, #bar', {
 
 
 // Preloader
-fill.to('#preloader', {
-    duration: .6,
-    height: '0%',
-});
+// fill.to('#preloader', {
+//     duration: .6,
+//     height: '0%',
+// });
 
 
-let bar = document.querySelector('#barconfirm');
-let percent = document.querySelector('#percent');
-document.addEventListener('DOMContentLoaded', function () {
-    document.body.style.overflow = 'hidden';
-    let loaded = 0;
-    let total = document.getElementsByTagName('*').length;
-    let id = setInterval(frame, 10);
-    function frame() {
-        if (loaded >= total) {
-            clearInterval(id);
-            fill.play();
-            document.body.style.overflow = '';
-            gsap.fromTo('.onload-header', {
-                y: '-150%',
-                opacity: 0,
-            }, {
-                duration: 1.5,
-                delay: .2,
-                y: '0',
-                ease: 'power2.out',
-                opacity: 1,
-                delay: 2,
-            });
-            gsap.fromTo('.onload-bg-image', {
-                opacity: 0,
-            }, {
-                duration: 2,
-                ease: 'power2.out',
-                opacity: 1,
-                delay: 2,
-            });
-            gsap.fromTo('.onload-heading p span', {
-                y: '-100%'
-            }, {
-                duration: .1,
-                y: '0%',
-                stagger: .03,
-                ease: 'expo',
-                delay: .5,
-            });
-            gsap.fromTo('.onload-hero-links', {
-                y: '100%',
-                opacity: 0,
-            }, {
-                duration: 1.5,
-                y: '0%',
-                ease: 'expo',
-                opacity: 1,
-                delay: 2,
-            });
-            gsap.fromTo('#onload-parallax', {
-                y: '25%',
-                opacity: 0,
-            }, {
-                duration: 1.5,
-                y: '0%',
-                ease: 'expo',
-                delay: 2.5,
-                opacity: 1,
-            });
-        } else {
-            loaded++;
-            let progress = (loaded / total) * 100;
-            bar.style.width = progress + '%';
-            percent.innerHTML = Math.floor(progress) + '%';
-        }
-    }
-});
+// let bar = document.querySelector('#barconfirm');
+// let percent = document.querySelector('#percent');
+// document.addEventListener('DOMContentLoaded', function () {
+//     document.body.style.overflow = 'hidden';
+//     let loaded = 0;
+//     let total = document.getElementsByTagName('*').length;
+//     let id = setInterval(frame, 10);
+//     function frame() {
+//         if (loaded >= total) {
+//             clearInterval(id);
+//             fill.play();
+//             document.body.style.overflow = '';
+//             gsap.fromTo('.onload-header', {
+//                 y: '-150%',
+//                 opacity: 0,
+//             }, {
+//                 duration: 1.5,
+//                 delay: .2,
+//                 y: '0',
+//                 ease: 'power2.out',
+//                 opacity: 1,
+//                 delay: 2,
+//             });
+//             gsap.fromTo('.onload-bg-image', {
+//                 opacity: 0,
+//             }, {
+//                 duration: 2,
+//                 ease: 'power2.out',
+//                 opacity: 1,
+//                 delay: 2,
+//             });
+//             gsap.fromTo('.onload-heading p span', {
+//                 y: '-100%'
+//             }, {
+//                 duration: .1,
+//                 y: '0%',
+//                 stagger: .03,
+//                 ease: 'expo',
+//                 delay: .5,
+//             });
+//             gsap.fromTo('.onload-hero-links', {
+//                 y: '100%',
+//                 opacity: 0,
+//             }, {
+//                 duration: 1.5,
+//                 y: '0%',
+//                 ease: 'expo',
+//                 opacity: 1,
+//                 delay: 2,
+//             });
+//             gsap.fromTo('#onload-parallax', {
+//                 y: '25%',
+//                 opacity: 0,
+//             }, {
+//                 duration: 1.5,
+//                 y: '0%',
+//                 ease: 'expo',
+//                 delay: 2.5,
+//                 opacity: 1,
+//             });
+//         } else {
+//             loaded++;
+//             let progress = (loaded / total) * 100;
+//             bar.style.width = progress + '%';
+//             percent.innerHTML = Math.floor(progress) + '%';
+//         }
+//     }
+// });
 
 
 
@@ -153,8 +153,8 @@ function scrollToSection(targetSection) {
 const btn1 = document.getElementById('btn1');
 const btn2 = document.getElementById('btn2');
 const btn3 = document.getElementById('btn3');
-const btn4 = document.getElementById('btn5');
-const btn5 = document.getElementById('btn4');
+const btn4 = document.getElementById('btn4');
+const btn5 = document.getElementById('btn5');
 btn1.addEventListener('click', function () {
     const aboutSection = document.getElementById('about-section');
     scrollToSection(aboutSection);
@@ -167,10 +167,9 @@ btn3.addEventListener('click', function () {
     const skillSection = document.getElementById('skill-section');
     scrollToSection(skillSection);
 });
-btn4.addEventListener('click', function () {
-    const contactSection = document.getElementById('contact-section');
-    scrollToSection(contactSection);
-});
+// btn4.addEventListener("click", function () {
+//     window.open("https://www.behance.net/sudhanshuk", "_blank");
+// });
 btn5.addEventListener('click', function () {
     const contactSection = document.getElementById('contact-section');
     scrollToSection(contactSection);

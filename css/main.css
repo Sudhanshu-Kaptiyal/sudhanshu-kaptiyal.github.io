@@ -333,6 +333,11 @@ body {
   margin-bottom: 0 !important;
 }
 
+.menu ul #btn4 {
+  padding: 0 !important;
+  margin-bottom: 1.5rem !important;
+}
+
 .menu ul li {
   opacity: 0;
   transform: translateY(-25px);
@@ -346,6 +351,19 @@ body {
   padding-right: 4rem;
   transition: all 0.3s ease;
   margin-bottom: 1.5rem;
+}
+
+.menu ul li a {
+  padding-top: 44vh;
+  padding-bottom: 4vh;
+  position: relative;
+  width: 19vw;
+  display: inline-block;
+  color: #1D1F21;
+  padding-left: 4rem;
+  padding-right: 4rem;
+  transition: all 0.3s ease;
+  max-height: 288px !important;
 }
 
 .menu ul li p {
@@ -467,7 +485,8 @@ body {
   height: 450px;
   overflow: hidden;
   border-radius: 1rem;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .p-All-05 img {
@@ -506,7 +525,8 @@ body {
 
 .profile-pic img {
   width: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .danger-tab {
@@ -574,9 +594,6 @@ body {
 }
 
 .p-f {
-  -moz-transition: all 1s ease-in-out;
-  -ms-transition: all 1s ease-in-out;
-  -o-transition: all 1s ease-in-out;
   transition: all 1s ease-in-out;
   left: 0;
 }
@@ -589,21 +606,12 @@ body {
   height: 164px;
   width: 50%;
   left: 0%;
-  -webkit-transition: all 1s ease-in-out;
-  -moz-transition: all 1s ease-in-out;
-  -ms-transition: all 1s ease-in-out;
-  -o-transition: all 1s ease-in-out;
   transition: all 1s ease-in-out;
-  -moz-transform-origin: 100% 50%;
-  -webkit-transform-origin: 100% 50%;
-  -o-transform-origin: 100% 50%;
-  -ms-transform-origin: 100% 50%;
   transform-origin: 100% 50%;
 }
 
 .progress-circle #progress,
 .progress-circle #progress-ps {
-  -webkit-box-shadow: 0 1px 0 0.5px #D6D7D8;
   box-shadow: 0 1px 0 0.5px #D6D7D8;
   font-family: "Montserrat", sans-serif;
   margin: -70px 0 0 -70px;
@@ -699,7 +707,8 @@ body {
 }
 
 .work-img img {
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .work_image {
@@ -963,7 +972,6 @@ body {
 body {
   -webkit-user-select: none;
   -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -1020,6 +1028,17 @@ body {
     display: flex;
     justify-content: center;
     padding-top: 0vh;
+    width: 100%;
+  }
+  .menu ul li a {
+    display: flex;
+    justify-content: center;
+    padding-top: 0vh;
+    width: 100%;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    color: #1D1F21;
+    transition: all 0.3s ease;
   }
   .menu ul li bu {
     padding: 0;
@@ -1089,7 +1108,8 @@ body {
     height: 180px;
     overflow: hidden;
     border-radius: 1rem;
-    object-fit: cover;
+    -o-object-fit: cover;
+       object-fit: cover;
   }
   .section-2,
   .section-1,
