@@ -485,8 +485,7 @@ body {
   height: 450px;
   overflow: hidden;
   border-radius: 1rem;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 .p-All-05 img {
@@ -525,8 +524,7 @@ body {
 
 .profile-pic img {
   width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 .danger-tab {
@@ -594,6 +592,9 @@ body {
 }
 
 .p-f {
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
   transition: all 1s ease-in-out;
   left: 0;
 }
@@ -606,12 +607,21 @@ body {
   height: 164px;
   width: 50%;
   left: 0%;
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
   transition: all 1s ease-in-out;
+  -moz-transform-origin: 100% 50%;
+  -webkit-transform-origin: 100% 50%;
+  -o-transform-origin: 100% 50%;
+  -ms-transform-origin: 100% 50%;
   transform-origin: 100% 50%;
 }
 
 .progress-circle #progress,
 .progress-circle #progress-ps {
+  -webkit-box-shadow: 0 1px 0 0.5px #D6D7D8;
   box-shadow: 0 1px 0 0.5px #D6D7D8;
   font-family: "Montserrat", sans-serif;
   margin: -70px 0 0 -70px;
@@ -707,8 +717,7 @@ body {
 }
 
 .work-img img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 .work_image {
@@ -972,6 +981,7 @@ body {
 body {
   -webkit-user-select: none;
   -moz-user-select: none;
+  -ms-user-select: none;
   user-select: none;
 }
 
@@ -1108,8 +1118,7 @@ body {
     height: 180px;
     overflow: hidden;
     border-radius: 1rem;
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
   }
   .section-2,
   .section-1,
